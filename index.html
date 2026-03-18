@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RSVP Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>RSVP</h1>
+        <form id="rsvp-form">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label>Will you be attending?</label>
+            <div class="radio-group">
+                <input type="radio" id="attending-yes" name="attending" value="yes" required>
+                <label for="attending-yes">Yes</label>
+                <input type="radio" id="attending-no" name="attending" value="no">
+                <label for="attending-no">No</label>
+            </div>
+
+            <label for="guests">Number of Guests:</label>
+            <input type="number" id="guests" name="guests" min="0" value="0">
+
+            <label for="comments">Comments:</label>
+            <textarea id="comments" name="comments" rows="4"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
